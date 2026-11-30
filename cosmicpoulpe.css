@@ -1,0 +1,33 @@
+#cosmicpoulpe-setup-link {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 6px;
+  margin-bottom: 8px;
+  position: relative;
+  z-index: 100;
+}
+
+#cosmicpoulpe-setup-link a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 16px;
+  border: 1px solid #c78b3a;
+  border-radius: 6px;
+  color: #f2e3c6;
+  background: rgba(10, 8, 14, 0.82);
+  box-shadow: 0 0 8px rgba(199, 139, 58, 0.22);
+  font-weight: 700;
+  text-decoration: none;
+  line-height: 1.2;
+  transition: 120ms ease-in-out;
+}
+
+#cosmicpoulpe-setup-link a:hover,
+#cosmicpoulpe-setup-link a:focus-visible {
+  color: #fff5df;
+  border-color: #e5a64d;
+  background: rgba(69, 38, 24, 0.95);
+  box-shadow: 0 0 12px rgba(229, 166, 77, 0.45);
+}
