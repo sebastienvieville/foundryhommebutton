@@ -1,0 +1,43 @@
+#cosmicpoulpe-setup-link {
+  position: fixed;
+  top: 22px;
+  left: 22px;
+  z-index: 100000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 190px;
+  min-height: 52px;
+  padding: 10px 18px;
+  box-sizing: border-box;
+
+  color: #f4e7cb;
+  background: rgba(20, 15, 17, 0.94);
+  border: 1px solid #9f6b27;
+  border-radius: 6px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.75), inset 0 0 8px rgba(159, 107, 39, 0.18);
+
+  font-family: "Signika", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+  text-decoration: none;
+  text-shadow: 0 1px 2px #000;
+
+  cursor: pointer;
+  transition: background 120ms ease, border-color 120ms ease, color 120ms ease, transform 120ms ease;
+}
+
+#cosmicpoulpe-setup-link:hover,
+#cosmicpoulpe-setup-link:focus-visible {
+  color: #fff4d6;
+  background: rgba(76, 42, 22, 0.97);
+  border-color: #d89b45;
+  outline: none;
+  transform: translateY(-1px);
+}
+
+#cosmicpoulpe-setup-link:active {
+  transform: translateY(1px);
+}
