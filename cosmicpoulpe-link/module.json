@@ -1,10 +1,14 @@
 {
   "id": "cosmicpoulpe-link",
-  "title": "CosmicPoulpe.fr - Setup Link",
-  "description": "Ajoute un bouton CosmicPoulpe.fr en haut a gauche de l'ecran Foundry.",
+  "title": "CosmicPoulpe.fr",
+  "description": "Ajoute un bouton CosmicPoulpe.fr sous la version de Foundry dans le menu des paramètres.",
   "version": "1.0.0",
-  "authors": [{ "name": "CosmicPoulpe.fr" }],
-  "compatibility": { "minimum": "14", "verified": "14" },
-  "esmodules": ["scripts/cosmicpoulpe-link.js"],
-  "styles": ["styles/cosmicpoulpe-link.css"]
+  "compatibility": { "minimum": "13", "verified": "14" },
+  "authors": [{ "name": "CosmicPoulpe" }],
+  "esmodules": ["scripts/main.js"],
+  "styles": ["styles/style.css"],
+  "languages": [],
+  "url": "https://cosmicpoulpe.fr",
+  "manifest": "https://cosmicpoulpe.fr/foundry/module.json",
+  "download": "https://cosmicpoulpe.fr/foundry/cosmicpoulpe-link.zip"
 }

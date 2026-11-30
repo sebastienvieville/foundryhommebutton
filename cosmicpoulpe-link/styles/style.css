@@ -1,0 +1,15 @@
+.cosmicpoulpe-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 0.5rem 0;
+}
+.cosmicpoulpe-link {
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+.cosmicpoulpe-link:hover {
+  text-shadow: 0 0 8px var(--color-shadow-highlight, #ff6400);
+}
